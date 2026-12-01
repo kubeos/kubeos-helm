@@ -1,0 +1,23 @@
+Source: kubeos-helm
+Section: admin
+Priority: optional
+Maintainer: KubeOS <mail@kubeos.in>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.7.0
+Rules-Requires-Root: no
+Homepage: https://kubeos.in/
+
+Package: kubeos-helm
+Architecture: all
+Depends: ${misc:Depends}, helm (= 4.3.0-1)
+Description: KubeOS: the pinned Helm version a node runs
+ Names the exact Helm release a KubeOS node uses, and is what makes "which Helm
+ does this KubeOS run?" answerable with one command:
+ .
+     dpkg-query -W kubeos-helm
+ .
+ helm is the upstream deb, copied into the KubeOS archive byte for byte. It is not
+ rebuilt and not re-versioned, so it behaves exactly like the upstream release - but
+ it is only reachable from repo.kubeos.in, so `apt upgrade` can never move a node to
+ a Helm version KubeOS has not vetted. The upstream Helm repository is not configured
+ on a KubeOS node.

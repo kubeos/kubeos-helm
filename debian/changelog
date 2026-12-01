@@ -1,0 +1,8 @@
+kubeos-helm (1.0.0-1) trixie; urgency=medium
+
+  * First release: pin Helm 4.3.0-1, the version the dashboard's Helm page was
+    tested against, and mirror the upstream deb in repo.kubeos.in. The Helm
+    repository is no longer configured on a node, so `apt upgrade` can only reach
+    a Helm KubeOS has vetted.
+
+ -- KubeOS <mail@kubeos.in>  Wed, 02 Dec 2026 02:55:00 +0530

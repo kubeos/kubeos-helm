@@ -1,0 +1,15 @@
+# The Helm version a KubeOS node runs, and the exact file that carries it.
+#
+# FORMAT: <binary package> <version> <sha256 of the amd64 .deb>
+#
+# The deb is the upstream Helm package from
+#   https://packages.buildkite.com/helm-linux/helm-debian/any/
+# copied into the KubeOS archive BYTE FOR BYTE - not rebuilt, not re-versioned.
+# KubeOS therefore controls when Helm moves: `apt upgrade` on a node can only reach
+# a version listed here, because the Helm repository is not configured on a KubeOS
+# node at all.
+#
+# To move Helm: edit the upstream line in bin/mirror.sh, update this file with the
+# new version and hash from the upstream Packages index, bump debian/changelog,
+# build, publish the metapackage, then run bin/mirror.sh. Nothing else changes.
+helm 4.3.0-1 a1cf594adc44e0a99012c8a630cfac48c73ab8c7e7d7ef893e95a78250dbcfa3
