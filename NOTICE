@@ -1,0 +1,13 @@
+KubeOS: kubeos-helm
+Copyright 2026 KubeOS contributors
+
+This repository's own work - the metapackage in debian/, PINNED, bin/mirror.sh and
+this README - is licensed AGPL-3.0 (see LICENSE).
+
+The helm deb that bin/mirror.sh downloads and publishes is NOT part of this
+repository's source and is NOT AGPL-3.0. It is the upstream Helm package, licensed
+Apache-2.0, copied into repo.kubeos.in byte for byte. Its copyright file is installed
+on a node at /usr/share/doc/helm/copyright.
+
+KubeOS is not affiliated with, endorsed by, or sponsored by the Helm project or the
+Cloud Native Computing Foundation. The name "KubeOS" identifies this distribution only.

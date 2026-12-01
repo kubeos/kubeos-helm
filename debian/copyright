@@ -2,6 +2,9 @@ Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Upstream-Name: KubeOS
 Upstream-Contact: https://kubeos.in/
 Source: https://github.com/kubeos/KubeOS-Linux
+Comment: The helm deb that bin/mirror.sh downloads is not part of this source
+ package and is not AGPL-3.0: it is the upstream Apache-2.0 package, copied
+ byte for byte. Its copyright file is installed on a node at /usr/share/doc/helm/copyright.
 
 Files: *
 Copyright: KubeOS contributors

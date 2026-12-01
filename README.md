@@ -32,3 +32,12 @@ with `=`.
 3. Bump `debian/changelog` and the `Depends:` pin in `debian/control`.
 4. Build and publish the metapackage.
 5. Run `bin/mirror.sh` from the builder.
+
+## Licence
+
+The metapackage in `debian/`, `PINNED`, `bin/mirror.sh` and this README are KubeOS's own
+work, licensed AGPL-3.0 (see `LICENSE`).
+
+The `helm` deb that `bin/mirror.sh` mirrors is **not** part of this repository's source
+and is **not** AGPL-3.0: it is the upstream helm package, licensed Apache-2.0, copied
+byte for byte. Its copyright file is installed on a node at `/usr/share/doc/helm/copyright`.
